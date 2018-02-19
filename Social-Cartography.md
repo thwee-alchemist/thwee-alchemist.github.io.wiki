@@ -1,4 +1,3 @@
-# Social Cartography
 We have contact lists. We should want graphs. Graphs are superior to text in many ways. A text can convey a social dynamic, while a graph can visualize it. Want to show that one group of people is killing another? You can do that with a graph. Want to show who your representatives are meeting? You can do that with a graph. 
 
 My premise, after a decade of refinement is pretty simple:
