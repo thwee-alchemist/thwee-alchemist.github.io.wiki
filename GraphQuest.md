@@ -1,7 +1,7 @@
 GraphQuest is a graph based version of KDE's Konquest. 
 
 The game is played on a map of star systems and wormholes, similar to a 3D board game. Each star system has 
-* an efficiency, the multiplier with which ships leave this star system, 
+* an efficiency, the multiplier with which ships leave this star system, and
 * a production rate, the rate at which new ships are produced (per round).
 
 Ships travel in fleets, their home base determines their efficiency multiplier. 
