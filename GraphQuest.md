@@ -7,3 +7,5 @@ The game is played on a map of star systems and wormholes, similar to a 3D board
 Ships travel in fleets, one edge per round, their home base determines their efficiency multiplier. 
 Each turn, the server prompts the players for their orders, fleets created from owned owned star systems that attack a neighboring star system (or even a distant star system, I don't know yet). The players indicate when they are done giving orders by clicking a button. When all players have clicked that button, the game continues with the server calculating the results of the orders given, and updates the players' clients with updates. 
 
+The game is done, you can find it at [https://graph-quest.herokuapp.com](https://graph-quest.herokuapp.com).
+
