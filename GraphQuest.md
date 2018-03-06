@@ -1,4 +1,4 @@
-GraphQuest is a graph based version of KDE's Konquest. 
+[GraphQuest](https://graph-quest.herokuapp.com) is a graph based version of KDE's Konquest. 
 
 The game is played on a map of star systems and wormholes, similar to a 3D board game. Each star system has 
 * an efficiency, the multiplier with which ships leave this star system, and
