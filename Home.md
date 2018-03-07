@@ -2,4 +2,4 @@ Welcome to my page wiki. I shall use this space to share some of my writings and
 
 Recent bits:
 * [GraphQuest](GraphQuest)
-* [Social Cartography](Social Cartography)
+* [Social Cartography](Social_Cartography)
